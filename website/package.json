@@ -19,10 +19,10 @@
     "dev": "docusaurus start"
   },
   "dependencies": {
-    "@docusaurus/core": "^3.5.2",
+    "@docusaurus/core": "^3.9.2",
     "@docusaurus/logger": "^3.4.0",
-    "@docusaurus/plugin-ideal-image": "^3.5.2",
-    "@docusaurus/preset-classic": "^3.5.2",
+    "@docusaurus/plugin-ideal-image": "^3.9.2",
+    "@docusaurus/preset-classic": "^3.9.2",
     "@mdx-js/react": "^3.0.0",
     "clsx": "^2.0.0",
     "docusaurus-lunr-search": "^3.4.0",
@@ -31,7 +31,7 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-slick": "^0.30.2",
-    "serve": "^14.2.3",
+    "serve": "^14.2.5",
     "slick-carousel": "^1.8.1",
     "@babel/core": "^7.22.1",
     "@babel/plugin-syntax-jsx": "^7.22.5",
@@ -49,7 +49,7 @@
     "eslint-plugin-react": "^7.33.2",
     "eslint-plugin-react-hooks": "^4.6.0",
     "front-matter-loader": "^2.0.0",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.1.1",
     "prettier": "^3.1.1",
     "remark-frontmatter": "^5.0.0",
     "stylelint": "^16.0.2"
